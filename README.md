@@ -78,6 +78,37 @@ Meu objetivo é transformar ideias em projetos reais, combinando tecnologia, seg
 
 ---
 
+
+## 📊 ESTATÍSTICAS GITHUB
+
+<div align="center">
+
+<img width="75%" src="https://github-readme-stats.vercel.app/api?username=matuwessssss&show_icons=true&bg_color=050A12&title_color=00C8FF&text_color=FFFFFF&icon_color=008CFF&border_color=008CFF&hide_rank=true&locale=pt-br"/>
+
+</div>
+
+---
+
+
+---
+
+## 📬 CONTATO PROFISSIONAL
+
+<div align="center">
+
+**Precisa de uma solução tecnológica para seu negócio?**
+
+Entre em contato e vamos transformar sua ideia em realidade.
+
+<a href="https://www.instagram.com/mateusarantes.dev/">
+<img src="https://img.shields.io/badge/INSTAGRAM-@mateusarantes.dev-008CFF?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050A12"/>
+</a>
+
+</div>
+
+---
+
+
 ## 🎯 DIFERENCIAIS
 
 - Interfaces modernas e responsivas.
