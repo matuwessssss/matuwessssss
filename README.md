@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:03152B,100:008CFF&height=250&section=header&text=MATEUS%20ARANTES%20TECH&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DESENVOLVIMENTO%20%7C%20TECNOLOGIA%20%7C%20INOVACAO&descSize=14&descAlignY=55"/>
+<img width="100%" src="./banner.png" alt="Mateus Arantes Tech"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=800&lines=FULL+STACK+DEVELOPER;DESENVOLVIMENTO+WEB;SISTEMAS+PERSONALIZADOS;AUTOMACAO+E+TECNOLOGIA" />
 
@@ -65,13 +65,16 @@ Meu objetivo é transformar ideias em projetos reais, combinando tecnologia, seg
 
 ## 📂 PROJETOS
 
+
 | PROJETO | DESCRIÇÃO |
 | :--- | :--- |
-| **Mateus Maker Live** | Plataforma de gerenciamento de transmissões ao vivo integrada ao OBS Studio. |
-| **Mateus Optimizer** | Sistema de otimização e gerenciamento para Windows. |
-| **Sistemas Web** | Desenvolvimento de sistemas administrativos e plataformas personalizadas. |
+| **Innova Estratégia — SAPL** | Desenvolvimento, manutenção e modernização de sistemas legislativos utilizados por câmaras municipais. Gestão de servidores, Docker, Nginx, implantação em produção e otimização de desempenho. |
+| **Mateus Maker Live** | Plataforma de gerenciamento de transmissões ao vivo, controle remoto e integração com OBS Studio. |
+| **Mateus Optimizer** | Sistema de otimização e gerenciamento para Windows, com controle de licenciamento. |
+| **Estúdio FM Produções** | Desenvolvimento de website institucional com interfaces modernas, animações e elementos 3D. |
+| **Sistemas Web** | Desenvolvimento de sistemas administrativos, dashboards e plataformas personalizadas. |
 | **Portfólios Digitais** | Sites profissionais, responsivos e interativos. |
-| **Infraestrutura** | Gerenciamento de servidores, containers e aplicações web. |
+| **Infraestrutura** | Gerenciamento de servidores Linux, containers e aplicações web. |
 
 ---
 
