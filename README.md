@@ -63,18 +63,14 @@ Meu objetivo é transformar ideias em projetos reais, combinando tecnologia, seg
 
 ---
 
-## 📂 PROJETOS
-
+## 📂 PROJETOS EM DESTAQUE
 
 | PROJETO | DESCRIÇÃO |
 | :--- | :--- |
-| **Innova Estratégia — SAPL** | Desenvolvimento, manutenção e modernização de sistemas legislativos utilizados por câmaras municipais. Gestão de servidores, Docker, Nginx, implantação em produção e otimização de desempenho. |
-| **Mateus Maker Live** | Plataforma de gerenciamento de transmissões ao vivo, controle remoto e integração com OBS Studio. |
-| **Mateus Optimizer** | Sistema de otimização e gerenciamento para Windows, com controle de licenciamento. |
-| **Estúdio FM Produções** | Desenvolvimento de website institucional com interfaces modernas, animações e elementos 3D. |
-| **Sistemas Web** | Desenvolvimento de sistemas administrativos, dashboards e plataformas personalizadas. |
-| **Portfólios Digitais** | Sites profissionais, responsivos e interativos. |
-| **Infraestrutura** | Gerenciamento de servidores Linux, containers e aplicações web. |
+| **[Innova Estratégia](../innova-estrategia)** | Desenvolvimento, manutenção e modernização de sistemas, infraestrutura e gerenciamento de servidores. |
+| **[Mateus Maker Live](../mateus-maker-live)** | Plataforma de gerenciamento de transmissões ao vivo e integração com OBS Studio. |
+| **[Estúdio FM Produções](../estudio-fm-producoes)** | Website institucional com design premium, animações e experiências interativas. |
+| **[Portfólios Profissionais](../portfolios-profissionais)** | Desenvolvimento de websites, landing pages e soluções digitais personalizadas. |
 
 ---
 
